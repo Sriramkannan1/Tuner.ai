@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node / Frontend / Website builds
+node_modules/
+app/frontend/dist/
+website/dist/
+
+# PyInstaller / Installer outputs (keep .spec files)
+dist/
+build/*
+!build/*.spec
+*.exe
+
+# Local runtime, databases, models & user project workspaces
+app-data/
+projects/
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

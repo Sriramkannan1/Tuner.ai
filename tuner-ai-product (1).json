@@ -1,0 +1,74 @@
+{
+  "name": "Tuner.ai",
+  "slug": "tuner-ai",
+  "tagline": "Local-first LLM fine-tuning on your own documents",
+  "shortDescription": "Turn internal manuals, policies, and technical PDFs into verified datasets and fine-tuned local QLoRA models on Windows with zero cloud leakage.",
+  "longDescription": "Tuner.ai is a standalone, local-first Windows desktop platform for fine-tuning open-weight language models on private enterprise documents. It combines hierarchy-aware PDF, DOCX, TXT, and Markdown ingestion, 7-stage adaptive Knowledge Unit extraction, evidence-grounded Chat JSONL generation, CUDA/CPU hardware diagnostics with one-click VRAM control, supervised background QLoRA training, and an adapter-pinned local chat workspace.",
+  "category": "Local AI & Fine-Tuning",
+  "status": "PUBLISHED",
+  "visibility": "PUBLIC",
+  "featured": true,
+  "displayOrder": 1,
+  "websiteUrl": "https://tuner-ai.netlify.app",
+  "documentationUrl": "https://github.com/Sriramkannan1/Tuner.ai",
+  "problemStatement": "Organizations want LLMs tailored to their internal policies and SOPs, but cloud fine-tuning exposes sensitive files while naive chunk-to-template datasets cause hallucinations and require complex Python and GPU setup.",
+  "howItWorks": "1. Import PDF, DOCX, TXT, or Markdown files with header/footer stripping and page traceability.\n2. Extract structured Knowledge Units and generate verified multi-task Chat JSONL.\n3. Select a curated open-weight model (Qwen 2.5, SmolLM2, Llama 3.2) and run hardware Ready Check.\n4. Train 4-bit QLoRA adapters in a supervised background process (even with the laptop lid closed) and chat locally with adapter pinning.",
+  "features": [
+    {
+      "title": "7-Stage Adaptive Dataset Engine",
+      "description": "Extracts definitions, rules, procedures, exceptions, and numerical limits into verified Chat JSONL instead of repetitive fixed-character slices."
+    },
+    {
+      "title": "Supervised Background QLoRA",
+      "description": "Runs 4-bit QLoRA fine-tuning in an isolated local worker with live loss telemetry, checkpoints, and optional lid-closed execution."
+    },
+    {
+      "title": "One-Click Free VRAM & Ready Check",
+      "description": "Inspects CUDA VRAM, RAM, and disk space before training and unloads chat models from GPU memory with one click."
+    },
+    {
+      "title": "Adapter-Pinned Chat Workspace",
+      "description": "Maintains separate saved conversations pinned to specific LoRA adapters or the base model with Copy, Rerun, Edit, and grounded refusal."
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Hierarchy-Aware Document Parsing",
+      "description": "Preserves section numbers, tables, clauses, and page references across PDF, DOCX, TXT, and Markdown inputs."
+    },
+    {
+      "title": "Evidence-Grounded Verification",
+      "description": "Scores grounding against source text and trains abstention behavior so the fine-tuned model avoids fabricating undocumented policies."
+    },
+    {
+      "title": "Standalone Windows Runtime",
+      "description": "Ships as Tuner.ai-Setup.exe with a bundled frozen Python + FastAPI + PyTorch engine and native PyWebView desktop shell."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Internal Policy & HR Assistants",
+      "description": "Fine-tune a private assistant on employee handbooks, leave rules, and compliance manuals without uploading confidential PDFs.",
+      "audience": "HR & Compliance Teams",
+      "outcome": "100% on-device inference with source-grounded policy answers"
+    },
+    {
+      "title": "Technical SOP & Engineering Copilots",
+      "description": "Convert deployment guides, architecture specs, and runbooks into procedural QLoRA adapters for fast local lookup.",
+      "audience": "Engineering & Operations",
+      "outcome": "Zero cloud API cost and reproducible local adapters"
+    }
+  ],
+  "integrations": [
+    {
+      "name": "Local LoRA & GGUF Export",
+      "category": "Model Runtime",
+      "description": "Exports verified LoRA adapters and local inference artifacts"
+    },
+    {
+      "name": "NVIDIA CUDA & CPU Fallback",
+      "category": "Hardware",
+      "description": "Automatic VRAM sizing for 4-6 GB+ laptop GPUs and CPU fallback"
+    }
+  ]
+}

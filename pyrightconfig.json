@@ -1,0 +1,6 @@
+{
+  "include": ["app/backend", "app/desktop"],
+  "extraPaths": ["app/backend"],
+  "pythonVersion": "3.10",
+  "reportMissingModuleSource": "none"
+}
